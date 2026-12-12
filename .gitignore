@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Журнал приложения
+logs/
+app.log
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
